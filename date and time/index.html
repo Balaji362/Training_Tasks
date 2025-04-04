@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Date and Time</title>
+        <link rel="stylesheet" href="assets/styles/bootstrap.min.css">
+        <script src="assets/js/script.js"></script>
+    </head>
+
+    <body>
+
+        <div class="container text-center">
+            <h2 class="mb-4 text-center">Current Date and Time</h2>
+            <form onsubmit="showDate(event)">
+            <button class="btn btn-success" type="submit">Show</button>
+
+            <button class="btn btn-warning " type="reset">Clear</button>
+            
+            
+            <div class="container">
+                <div class="row mt-4">
+                    <div class="col-sm">
+                        Year
+                    </div>
+                    <div class="col-sm">
+                        Month
+                    </div>
+                    <div class="col-sm">
+                        Date
+                    </div>
+                    <div class="col-sm">
+                        Hour
+                    </div>
+                    <div class="col-sm">
+                        Minute
+                    </div>
+                    <div class="col-sm">
+                        Seconds
+                    </div>
+                    <div class="col-sm">
+                        Millisec
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-sm">
+                        <input type="text" id="year" class="w-75" readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="month" class="w-75"  readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="date" class="w-75"  readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="hour" class="w-75"  readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="minute" class="w-75"  readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="seconds" class="w-75" readonly>
+                    </div>
+                    <div class="col-sm">
+                        <input type="text" id="millisecond" class="w-75" readonly>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="text-center mt-5">+GMT 053 (Indian Standard Time)</h2>
+            <div class="row mt-4">
+                <div class="col">
+                    Local Date & Time
+                </div>
+                <div class="col">
+                    <input type="text" id="local" readonly>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col">
+                    UTC
+                </div>
+                <div class="col">
+                    <input type="text" id="utc" readonly>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col">
+                    UTC Milliseconds
+                </div>
+                <div class="col">
+                    <input type="text" id="utcmilliseconds" readonly>
+                </div>
+            </div>
+            </form>
+        </div>
+    </body>
+</html>
