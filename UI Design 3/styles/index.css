@@ -1,0 +1,140 @@
+body{
+    font-family: system-ui;
+    justify-content: center;
+    align-items:center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.container{
+    width:45rem;
+    border:1px solid rgb(199, 199, 199);
+}
+
+.image{
+    margin-bottom: 50px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+}
+
+label{
+    display: block;
+    margin-bottom: 21px;
+}
+
+.row1{
+    width:47rem;
+    padding:20px;
+    position:relative;
+}
+
+.column{
+    width:47%;
+    padding-left: 17px;
+}
+
+.column2{
+    width:42%;
+}
+
+.column1{
+    width:45%;
+    padding-left:17px;
+    padding-top:20px;
+}
+.column2{
+    padding:20px;
+}
+
+.column3{
+    width:47%;
+    padding-left: 20px;
+    font-size: 12px;
+}
+
+#country{
+    font-size:12px;
+}
+
+.column4{
+    padding:16px;
+}
+ hr{
+    margin:0;
+    border: 1px solid  rgb(228, 228, 228);
+ }
+#hr{
+   transform:rotate(180deg);
+}
+ .address{
+    padding:18px;
+}
+
+input,select{
+    padding-right: 5px;
+    margin-top: 7px;
+    margin-bottom: 16px;
+    width:90%;
+    border:none;
+    outline:none;
+    border-bottom: 1px solid rgb(218, 218, 218);
+    padding-left: 4px;
+}
+textarea{
+    background-color: rgb(245, 245, 245);
+    border: none;
+    resize: none;
+}
+
+select{
+    position: relative;
+    height: 50px;
+    color: rgb(150, 150, 150);
+    background-color: rgb(245, 245, 245);
+    border:none;
+    border-bottom:0.5px solid rgb(218, 218, 218);
+    appearance: none;
+}
+
+.flex{
+    display:flex;
+}
+
+.row2{
+    width:100%;
+}
+
+#button{
+    width:100%;
+    background-color: rgb(26, 0, 95);
+    color:white;
+    font-weight: 500;
+    height:3%;
+}
+
+input[type="range"]{
+    accent-color: rgb(26, 0, 95); 
+    width:80%;
+
+}
+
+.text{
+    color:rgb(26, 0, 95);
+}
+
+.hundred{
+    position:absolute;
+    right:15%;
+    bottom:44%;
+
+}
+
+.arrow{
+    position:absolute;
+    top:46%;
+    right:13%;
+}

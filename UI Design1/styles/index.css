@@ -1,0 +1,141 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+body{
+  font-family:system-ui;
+  background-color: #ffffff;
+  color:rgb(247, 247, 247);
+}
+
+.header{
+  justify-content: center;
+  padding: 30px;
+}
+
+.title{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.line1{
+  font-weight: 920;
+  font-size: 42px;
+} 
+
+.line2{
+  font-weight: 920;
+  font-size: 55px;
+}
+
+.logo-title{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.logo{
+  justify-content: center;
+  width: 5.625rem;
+  height: auto;
+}
+
+h3{
+  font-family: "open sans";
+  font-weight: 600;
+  text-align: center;
+  font-size: 29px;
+}
+
+h4{
+  font-family: "open sans";
+  font-size: 20px;
+  padding-top: 30px;
+  padding-bottom: 15px;
+  text-align: center;
+  color: #e7e0e0;
+  font-weight: 650;
+}
+
+.container{
+  width:45rem;
+  margin: 20px auto;
+  background-color:#3c576c;
+  padding: 20px;
+  border-radius: 2px;
+ }
+
+input{
+  background: transparent;
+  border: none;
+  margin-top: 5px;
+  padding: 5px 6px;
+  font-size: 15px;
+  color: rgb(236, 236, 236);
+  width: 100%;
+  border-bottom:  1px solid rgb(184, 183, 183);
+  outline: none;
+}
+
+label{
+  font-family:  system-ui;
+  font-weight: 370;
+  display: block;
+  margin-top: 20px;
+}
+
+.row ,.row1,.row2,.row3{
+  display: flex;
+  margin-top: 10px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.column{
+  width: 48%;
+}
+
+.full-width1{
+  font-size: 11px;
+  width: 100%;
+  padding-bottom: 12px;
+}
+form{
+  padding-left: 70px;
+  padding-right: 70px;
+}
+.row2,.row3{
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+.column1{
+  padding-top: 2px;
+  width: 46%;
+}
+
+.cl{
+display: flex;
+}
+
+
+#Medical{
+padding-top: 7px;
+}
+
+.row1{
+  padding-bottom: 25px;
+}
+
+.row,.row1{
+  font-size: 13px;
+}
+
+.full-width{
+  font-size: 13px;
+}
+
+.ad{
+  font-size: 13px;
+}
